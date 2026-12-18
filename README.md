@@ -1,58 +1,50 @@
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
+<h1 align="center">Mohammad Hasan</h1>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Backend%20Developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22">
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1800&color=F75C7E&center=true&vCenter=true&width=480&height=46&lines=Backend+Developer+%7C+C%23+%26+.NET;1%2C000%2B+problems+solved" alt="Backend Developer | C# &amp; .NET · 1,000+ problems solved">
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammad-hasan-abdelqader-7a833b32a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/eng_mohammadhasan/"><img src="https://img.shields.io/badge/LeetCode-222222?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>
 </p>
 
-- 🏢 Software Engineering Student
-- 👨‍💻 Constantly learning and exploring new technologies to improve my skills.
-- 💬 Ask me about Java, C++, C#, Angular, SQL, and problem solving.
-- ⚡ Fun Fact: I'm a coffee enthusiast and my perfect day starts and ends with a cup of coffee.
+I'm a software engineering student focused on **backend development with C# and .NET**. I enjoy breaking down tricky problems and writing code that's easy to read, reuse, and maintain.
 
----
+I've solved **1,000+ programming problems** across multiple platforms. I type at about **170 WPM**, and my day starts and ends with coffee. ☕
 
-### Connect with Me:
+## Tech stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad_Hasan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=20)](https://www.linkedin.com/in/mohammad-hasan-abdelqader-7a833b32a/)
+**Languages, backend & databases**
 
----
+![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-006E83?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle-C62828?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-# 💻 Tech Stack:
+**Frontend**
 
-## Programming Languages & Technologies:
+![Angular](https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-242424?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+**Tools & environment**
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=for-the-badge&logo=databricks&logoColor=white)
-![Oracle](https://img.shields.io/badge/oracle-%23F80000.svg?style=for-the-badge&logo=oracle&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
----
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-D94F22?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
-### Expertise & Skills 🏆
+## Problem solving
 
-## LeetCode Stats
+[![LeetCode stats and activity heatmap](https://leetcard.jacoblin.cool/eng_mohammadhasan?theme=dark&font=Baloo%202&ext=heatmap)](https://leetcode.com/u/eng_mohammadhasan/)
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/eng_mohammadhasan?theme=dark&font=Baloo%202&ext=heatmap)
+<details>
+<summary>View my LeetCode badges</summary>
 
-## LeetCode Badge
+![LeetCode badges](https://leetcode-badge-showcase.vercel.app/api?username=eng_mohammadhasan&theme=dark)
 
-![LeetCode badge](https://leetcode-badge-showcase.vercel.app/api?username=eng_mohammadhasan&theme=dark)
-
----
-
-- Solved 1000+ problem-solving questions across various platforms.
-- Fast typing speed (~170 WPM).
-- Functional, procedural, and object-oriented programming.
-- Clean, readable, reusable, and maintainable code.
-- Strong problem-solving and logical thinking skills.
+</details>
